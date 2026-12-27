@@ -1,6 +1,8 @@
 # Everything Else
 
-**Fast, lightweight, native Windows desktop file search coded in Rust by [NE Tech](https://github.com/LoneWalkerh/Everything-Else).**
+**Fast, lightweight, native Windows desktop file search coded in Rust by [NE Tech](https://netech.win/everything-else).**
+
+**Website:** https://netech.win/everything-else · **Discord:** https://discord.gg/2R55b3Xr7B
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20(x64)-0071E3?style=flat-square)
 ![Language](https://img.shields.io/badge/language-Rust-DEA584?style=flat-square)
